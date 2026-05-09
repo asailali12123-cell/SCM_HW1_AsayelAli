@@ -1,1 +1,2 @@
 # SCM_HW1_AsayelAli
+"Best practices in Software Configuration Management include maintaining a clear and consistent branching strategy to isolate features and fixes. It is also crucial to write meaningful commit messages that explain the 'why' behind changes to ensure a traceable project history. Regular merging and frequent communication within the team help prevent integration conflicts and keep the repository organized."
